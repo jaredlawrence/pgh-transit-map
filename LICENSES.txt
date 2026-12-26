@@ -1,0 +1,52 @@
+Getting around Pittsburgh: licenses and notices
+
+The data files (data/) and the street map (basemap/) are built from the sources below, and each
+keeps its source's terms.
+
+Place data © OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0 (https://opendatacommons.org/licenses/odbl/1-0/). The rest of the data keeps its sources' own terms; see LICENSES.txt.
+
+The places on this map (stores, restaurants, parks and the rest) come from OpenStreetMap and are available under the Open Database License (ODbL) 1.0, in data/index.json.
+
+This is an independent project. It isn't affiliated with or endorsed by Pittsburgh Regional Transit or any other agency whose data it uses.
+
+Sources
+-------
+- OpenStreetMap contributors: roads, paths and places (Open Database License (ODbL), https://opendatacommons.org/licenses/odbl/1-0/)
+  https://www.openstreetmap.org/copyright
+- Pittsburgh Regional Transit: the transit schedule and routes (PRT developer license)
+  https://www.rideprt.org/policies/developer-license-agreement/
+  Reproduced with permission granted by Pittsburgh Regional Transit (PRT). The information has been provided by means of a nonexclusive, limited, and revocable license granted by PRT. PRT does not guarantee the accuracy, adequacy, completeness, or usefulness of any information. PRT provides this information "as is" without warranty of any kind, express or implied, including, but not limited to, warranties of merchantability or fitness for a particular purpose and assumes no responsibility for anyone's use of the information.
+- U.S. Census Bureau: 2020 TIGER/Line geography, population and population centers; LEHD LODES jobs (public domain)
+  https://www.census.gov
+- National Center for Education Statistics: EDGE public school locations (public domain)
+  https://nces.ed.gov/programs/edge/
+- U.S. Department of Agriculture: SNAP-authorized retailers, filtered to grocery stores and matched to areas (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)
+  https://www.fna.usda.gov/snap/retailer-locator
+- PennDOT via PASDA: traffic counts and state roads, for the congestion model
+  https://www.pasda.psu.edu
+  THIS IS NOT A PENNSYLVANIA DEPARTMENT OF TRANSPORTATION APPROVED FILE. THE DEPARTMENT OF TRANSPORTATION RETAINS THE MASTER FILES.
+- City of Pittsburgh via WPRDC: neighborhood names and boundaries, used to name areas (Creative Commons Attribution)
+  https://data.wprdc.org/dataset/e672f13d-71c4-4a66-8f38-710e75ed80a4
+- U.S. Geological Survey: 3DEP elevation, for hills when walking and biking (public domain)
+  https://www.usgs.gov/3d-elevation-program
+- Protomaps: the street map's tiles, built from OpenStreetMap (ODbL (the OSM data))
+  https://protomaps.com
+- Internal Revenue Service: standard mileage rate
+  https://www.irs.gov/tax-professionals/standard-mileage-rates
+- PPA meter areas
+  https://data.wprdc.org/dataset/pittsburgh-parking-authority-meter-areas
+- PPA garage rate sheet (published rates)
+  https://www.pittsburghparking.com/files/sharedassets/public/v/1/facilities/documents/2023-garage-map-and-rates.pdf
+- Pitt visitor mobility guide (published rates)
+  https://www.pc.pitt.edu/sites/default/files/assets/mobility/MOB-260610-visitmobguide-Print-8.25x17.5in-TW-FINAL-BL.pdf
+- Pitt permit rates (published rates)
+  https://www.utimes.pitt.edu/news/parking-permit-rates
+- CMU visitor parking (published rates)
+  https://www.cmu.edu/transportation/park/visitor.html
+- UPMC patient parking (published rates)
+  https://www.upmc.com/locations/hospitals/presbyterian/locations/discount-parking
+
+Street map software
+-------------------
+- MapLibre GL JS: BSD-3-Clause; see basemap/lib/LICENSE-maplibre-gl.txt
+- PMTiles: BSD-3-Clause; see basemap/lib/LICENSE-pmtiles.txt
